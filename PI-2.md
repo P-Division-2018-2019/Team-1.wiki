@@ -42,6 +42,7 @@ Channel excavation consists of removing materials from channels, drainage ditche
 
 ### Earth
 This is a type of excavation classification that centers on the material being excavated, rather than the purpose for excavation. As you can probably guess, it pertains to the removal of soil (located beneath topsoil) and it could apply to earth removal for the purposes of laying a structure foundation, digging a drainage ditch, or any number of other construction or engineering projects.
+![](https://www.carnegierental.com.au/sites/default/files/Yanmar3TonJH.png)
 
 ### Footing
 Footings are foundations structures used to support buildings, bridges, and other structures by spreading the load so that the heavy structure above doesn’t sink or collapse. Footing excavation occurs after a building site has been properly graded, at which point excavation can begin. This type of excavation may be somewhat more precise than other types as the concrete for footings will likely be poured and left to set.
@@ -51,6 +52,7 @@ Stripping is a type of excavation that revolves more around clearing a large are
 
 ### Underground
 Excavations of this type occur underground, rather than above ground, meaning that different tools, equipment, and techniques may be required to remove materials safely and effectively. In many cases, vertical or diagonal shafts and/or horizontal tunnels are excavated for the purposes of building roadways, subways, canals, sewage, or other underground passages, as well as for other purposes.
+![](https://3dprintingindustry.com/wp-content/uploads/2017/08/MjkyMjA1NQ.jpeg)
 
 ## Experimental Robotic Excavator
 A number of experimental studies of robotic excavation have been conducted by using a conventional industrial robot fitted with a bucket as the end-effector. Although
