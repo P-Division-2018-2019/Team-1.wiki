@@ -34,11 +34,9 @@ area of research and development
 
 In engineering and construction, excavation consists of using tools, equipment, or explosives for the purposes of moving soil, rocks, or other materials. Excavation is undertaken for a number of purposes, and different types of excavation are classified either by their specific purpose or the type of material being excavated. Below are thirteen common types of excavation, by both type and material.
 
-### Bridge
-This type of excavation is related to the construction of bridges and centers on removing any materials that might impede the construction of the foundations, substructures, and so on required to support the bridge.
-
 ### Channel
 Channel excavation consists of removing materials from channels, drainage ditches, and so on for one of several purposes, but often to change the flow of water or increase capacity. This could help to alleviate flooding or alternately, stagnation and sediment buildup.
+![Channel Excavation](http://www.snkdrain.com/img/basement/basement-and-parking-2.png)
 
 ### Earth
 This is a type of excavation classification that centers on the material being excavated, rather than the purpose for excavation. As you can probably guess, it pertains to the removal of soil (located beneath topsoil) and it could apply to earth removal for the purposes of laying a structure foundation, digging a drainage ditch, or any number of other construction or engineering projects.
