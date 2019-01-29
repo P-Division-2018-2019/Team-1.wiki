@@ -47,6 +47,7 @@ Footings are foundations structures used to support buildings, bridges, and othe
 
 ### Stripping
 Stripping is a type of excavation that revolves more around clearing a large area rather than digging a pit or a trench, for example. Before construction or engineering projects can begin, an area may need to be cleared of topsoil, gravel, sand, rocks, and so on and grading might need to be done. In such cases, excavation will consist of clearing away wide, shallow swaths of material.
+![Stripping Excavation](https://www.diydoctor.org.uk/project_images/foundation%20project/trench%20copy.jpg)
 
 ### Underground
 Excavations of this type occur underground, rather than above ground, meaning that different tools, equipment, and techniques may be required to remove materials safely and effectively. In many cases, vertical or diagonal shafts and/or horizontal tunnels are excavated for the purposes of building roadways, subways, canals, sewage, or other underground passages, as well as for other purposes.
