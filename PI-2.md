@@ -66,3 +66,4 @@ direction control valves replaced by electrohydraulic
 servovalves. Ancillary equipment added to support the
 servovalves includes an accumulator with an unloading valve,
 solenoid check valves, and an oil-to-air radiator.
+![](https://www.nasa.gov/images/content/721702main_RASSOR-Z-shape226x.jpg)
