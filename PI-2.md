@@ -44,6 +44,7 @@ This is a type of excavation classification that centers on the material being e
 
 ### Footing
 Footings are foundations structures used to support buildings, bridges, and other structures by spreading the load so that the heavy structure above doesn’t sink or collapse. Footing excavation occurs after a building site has been properly graded, at which point excavation can begin. This type of excavation may be somewhat more precise than other types as the concrete for footings will likely be poured and left to set.
+![Footing Excavation](https://image.slidesharecdn.com/lecture3-excavation2014a1-140702193432-phpapp02/95/excavation-2014alecture3-4-638.jpg?cb=1404329728)
 
 ### Stripping
 Stripping is a type of excavation that revolves more around clearing a large area rather than digging a pit or a trench, for example. Before construction or engineering projects can begin, an area may need to be cleared of topsoil, gravel, sand, rocks, and so on and grading might need to be done. In such cases, excavation will consist of clearing away wide, shallow swaths of material.
