@@ -48,7 +48,7 @@ Footings are foundations structures used to support buildings, bridges, and othe
 
 ### Underground
 Excavations of this type occur underground, rather than above ground, meaning that different tools, equipment, and techniques may be required to remove materials safely and effectively. In many cases, vertical or diagonal shafts and/or horizontal tunnels are excavated for the purposes of building roadways, subways, canals, sewage, or other underground passages, as well as for other purposes.
-![Underground Bot by RC](![RC Excavator Bot](https://hackadaycom.files.wordpress.com/2012/07/joe-basement-275.jpg?w=800&h=599))
+![RC Excavator Bot](https://hackadaycom.files.wordpress.com/2012/07/joe-basement-275.jpg?w=800&h=599))
 
 ## Experimental Robotic Excavator
 A number of experimental studies of robotic excavation have been conducted by using a conventional industrial robot fitted with a bucket as the end-effector. Although
