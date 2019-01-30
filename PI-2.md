@@ -13,7 +13,8 @@ robotics and automation in construction [2]. Despite the apparent economic impor
 there have been few implementations of autonomous or
 teleoperated excavators.
 
-![Excavator](http://www.resolute-equipment.com/wp-content/uploads/2015/09/C830336.jpg)
+![RC Excavator Bot](https://hackadaycom.files.wordpress.com/2012/07/joe-basement-275.jpg?w=800&h=599)
+![Excavation Prototype](https://www.researchgate.net/profile/Yoshikazu_Mori/publication/220474424/figure/fig20/AS:668342960541722@1536356787796/Excavation-type-mine-removal-robot.jpg)
 
 
 
@@ -36,23 +37,19 @@ In engineering and construction, excavation consists of using tools, equipment, 
 
 ### Channel
 Channel excavation consists of removing materials from channels, drainage ditches, and so on for one of several purposes, but often to change the flow of water or increase capacity. This could help to alleviate flooding or alternately, stagnation and sediment buildup.
-![Channel Excavation](http://www.snkdrain.com/img/basement/basement-and-parking-2.png)
 
 ### Earth
 This is a type of excavation classification that centers on the material being excavated, rather than the purpose for excavation. As you can probably guess, it pertains to the removal of soil (located beneath topsoil) and it could apply to earth removal for the purposes of laying a structure foundation, digging a drainage ditch, or any number of other construction or engineering projects.
-![](https://www.carnegierental.com.au/sites/default/files/Yanmar3TonJH.png)
-
+![Earth Excavator](https://i.ytimg.com/vi/zslc1LA9ngI/hqdefault.jpg)
 ### Footing
 Footings are foundations structures used to support buildings, bridges, and other structures by spreading the load so that the heavy structure above doesn’t sink or collapse. Footing excavation occurs after a building site has been properly graded, at which point excavation can begin. This type of excavation may be somewhat more precise than other types as the concrete for footings will likely be poured and left to set.
-![Footing Excavation](https://image.slidesharecdn.com/lecture3-excavation2014a1-140702193432-phpapp02/95/excavation-2014alecture3-4-638.jpg?cb=1404329728)
+
 
 ### Stripping
 Stripping is a type of excavation that revolves more around clearing a large area rather than digging a pit or a trench, for example. Before construction or engineering projects can begin, an area may need to be cleared of topsoil, gravel, sand, rocks, and so on and grading might need to be done. In such cases, excavation will consist of clearing away wide, shallow swaths of material.
-![Stripping Excavation](https://www.diydoctor.org.uk/project_images/foundation%20project/trench%20copy.jpg)
 
 ### Underground
 Excavations of this type occur underground, rather than above ground, meaning that different tools, equipment, and techniques may be required to remove materials safely and effectively. In many cases, vertical or diagonal shafts and/or horizontal tunnels are excavated for the purposes of building roadways, subways, canals, sewage, or other underground passages, as well as for other purposes.
-![](https://3dprintingindustry.com/wp-content/uploads/2017/08/MjkyMjA1NQ.jpeg)
 
 ## Experimental Robotic Excavator
 A number of experimental studies of robotic excavation have been conducted by using a conventional industrial robot fitted with a bucket as the end-effector. Although
