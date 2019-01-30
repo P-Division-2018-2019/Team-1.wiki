@@ -2,11 +2,12 @@
 
 |Sl.No|Constraints                                     |
 |-----|--------------------------------------------------------------------------|
-|1.|Size of the bot 1.5*2 ft |
-|2.|the weight of the bot should be 2 kg.|
-|3.|the budget of the bot 2000|
-|4.|the depth should be about 1 ft|
-|5.|the bot should cover 1 ft while digging|
+|1.|Size of the bot 1.5*2 ft.|
+|2.|The weight of the bot should be 2 kg.|
+|3.|The budget of the bot 5000Rs/-.|
+|4.|The digging depth should be 5cm.|
+|5.|The bot should cover 5cm while digging.|
+|
 
 1.11. List of Functions
 
