@@ -9,6 +9,7 @@
 |5.|The bot should cover 5cm while digging.|
 |6.|The size of the blade should be 10cm.|
 |7.|The speed of bot should be 10km/sec.|
+***
 
 1.11. List of Functions
 
