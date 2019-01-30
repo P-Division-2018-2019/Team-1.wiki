@@ -11,7 +11,7 @@
 
 SI.NO|Category1: Cost |Category2: Performance  |Category3: User-Friendly |                                        
 |----|----------------|-----------------------|-------------------------|
-|1.|The budget of the bot 5000Rs/-|The bot should be able to collect the sand, mud and gravels particle.|The bot should work automatically, easy to carry. 
+|1.|The budget of the bot 5000Rs/-|The bot should be able to collect the sand, mud and gravels particle.|The bot should work automatically. 
 |2.|It should be cost-effective. |It should have very large battery power.|It should be user-friendly.
 
 
