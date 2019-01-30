@@ -7,14 +7,15 @@
 |3.|The budget of the bot 5000Rs/-.|
 |4.|The digging depth should be 5cm.|
 |5.|The bot should cover 5cm while digging.|
-|
+|6.|The size of the blade should be 10cm.|
+|7.|The speed of bot should be 10km/sec.|
 
 1.11. List of Functions
 
 |Sl.No|Functions                                       |
 |-----|--------------------------------------------------------------------------|
-|1.|What should be the speed at which the bot should move|
-|2.|The bot is used for the scientific study on collected samples |
-|3.||
-|4.||
-|5.||
+|1.|The bot should be able to collect the sand,mud and gravels particle.|
+|2.|The bot is used for the scientific study on collected samples.|
+|3.|It should have a camera and monitor on the dashboard.|
+|4.|The bot should be able to move and rotate smoothly.|
+
