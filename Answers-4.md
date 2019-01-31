@@ -12,5 +12,6 @@
 |8.|The battery should be rechargeable (Li-po Battery).|/|||   
 |9.|The bot should be able to rotate smoothly.|||/|
 |10.|The bot should move forward, backward, left and right.|||/|
-|11.|It should be able to store the collected particles.|||/|
+|11.|It should be able to collect particles.|||/|
 |12.|The bot should be easy to carry|/|||
+|13.|The bot should be able to store the particles.|/|||
