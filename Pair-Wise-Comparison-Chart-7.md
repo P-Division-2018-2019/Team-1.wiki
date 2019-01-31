@@ -1,5 +1,5 @@
 ##  1.8. Pair-Wise Comparison Chart(PCC)
-|GOALS|BATTERY|EAXY TO CARRY|REMOTE CONTROL|TOTAL SCORE|
+|GOALS|BATTERY|EASY TO CARRY|REMOTE CONTROL|TOTAL SCORE|
 |-----|----|-----------|-------------|-------------|
 |BATTERY|***|0|1|1|
 |EAXY TO CARRY|0|***|0|0|
