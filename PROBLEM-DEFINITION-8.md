@@ -1,8 +1,8 @@
 #  V.1.1.
-### Design a excavation bot which works automatically and has a good battery life which is affordable i.e cost effective and user friendly.
+### Design a excavation bot which works on remote control, has a rechargable battery and is easy to carry.
          
 # V.1.2.
-### Design a excavation bot which works automatically and has a good battery life which is affordable i.e cost effective and user friendly.The cost of the bot should be 5000Rs which should be 1.5*2 ft in size and weighs 2kg which can dig up to 5cm depth and has a 10cm blade which can move at a speed of 10Km/sec. 
+### Design a excavation bot which works on remote control, has a rechargable battery and is easy to carry. .The cost of the bot should be 5000Rs which should be 1.5*2 ft in size and weighs 2kg which can dig up to 5cm depth and can move at a speed of 10Km/hr. 
 
 # V.1.3.
-### Design a excavation bot which works automatically and has a good battery life which is affordable i.e cost effective and user friendly.The cost of the bot should be 5000Rs which should be 1.5*2 ft in size and weighs 2kg which can dig up to 5cm depth and has a 10cm blade which can move at a speed of 10Km/sec. The bot should be able to collect the sand, mud particles  and if possible store the particles, which is helpful for scitentific study and the bot should be able to move and rotate smoothly in any surface and gives notification when the task is completed.
+### Design a excavation bot which works on remote control, has a rechargable battery and is easy to carry. .The cost of the bot should be 5000Rs which should be 1.5*2 ft in size and weighs 2kg which can dig up to 5cm depth and can move at a speed of 10Km/hr. The bot should be able to collect the sand, mud particles and store the particles and the bot should be able to move in all directions and rotate smoothly on any surface.
