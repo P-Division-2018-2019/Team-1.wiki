@@ -5,9 +5,8 @@
 |1.|Size of the bot 1.5*2 ft.|
 |2.|The weight of the bot should be 2 kg.|
 |3.|The cost of the bot 5000Rs/-.|
-|4.|The digging depth should be 5cm .|
-|5.|The bot should cover 5cm square while digging.|
-|6.|The speed of bot should be 5km/hour.|
+|4.|The digging depth should be 5cm.|
+|5.|The speed of bot should be 5km/hour.|
 ***
 
 1.11. List of Functions
@@ -17,5 +16,5 @@
 |1.|The bot should be able to collect the sand,mud and gravels particle.|
 |2.|The bot should be able to rotate.|
 |3.|The bot should be able to move in forward,backward, left and right smoothly.|
-|4.|The bot should give notification after the completion of task in the remote controller.|
+|4.|The bot should be able to store the collected particles.|
 
