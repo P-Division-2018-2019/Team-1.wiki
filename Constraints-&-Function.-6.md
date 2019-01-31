@@ -17,7 +17,6 @@
 |-----|--------------------------------------------------------------------------|
 |1.|The bot should be able to collect the sand,mud and gravels particle.|
 |2.|The bot should be able to help for the scientific study on collected samples.|
-|3.|It should have a camera and monitor on the dashboard.|
-|4.|The bot should be able to move and rotate smoothly.|
-|5.|The bot should give notification after the completion of task.|
+|3.|The bot should be able to move and rotate smoothly.|
+|4.|The bot should give notification after the completion of task like buzzer or light.|
 
