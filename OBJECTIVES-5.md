@@ -3,15 +3,6 @@
 |Sl.No|Objectives                                        |
 |-----|--------------------------------------------------------------------------|
 |1.|The bot should work automatically.|
-|2.|It should be user friendly.|
+|2.|It should be user-friendly.|
 |3.|It should be cost effective.|
 |4.|It should have very large battery power.|
-
-## 1.6. Segregated Objectives
-
-SI.NO|Category1: Cost |Category2: Performance  |Category3: User-Friendly |                                        
-|----|----------------|-----------------------|-------------------------|
-|1.|The budget of the bot 5000Rs/-|The bot should be able to collect the sand, mud and gravels particle.|The bot should work automatically. 
-|2.|It should be cost-effective. |It should have very large battery power.|It should be user-friendly.
-
-
