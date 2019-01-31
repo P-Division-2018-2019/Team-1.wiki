@@ -12,9 +12,9 @@
 |8.|The digging depth should be minimum 5cm.||/||
 |9.|The bot should cover minimun of 5cm area while digging.||/||
 |10.|The weight of the load the robot should bear is minimum of 200g.||/||
-|12.|The size of the blade should be 10cm.||/||
-|13.|The bot should give notification after completion of task.|||/|   
-|14.|It should be user friendly.|/|||
-|15.|The bot should be able to move and rotate smoothly.|||/|
-|16.|It should be cost effective.|/||
-|17.|It should have very large battery power.|/||
+|11.|The size of the blade should be 10cm.||/||
+|12.|The bot should give notification after completion of task.|||/|   
+|13.|It should be user friendly.|/|||
+|14.|The bot should be able to move and rotate smoothly.|||/|
+|15.|It should be cost effective.|/||
+|16.|It should have very large battery power.|/||
