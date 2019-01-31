@@ -14,4 +14,4 @@
 |10.|The bot should give notification after completion of task in the remote controll.|||/|   
 |11.|The bot should be able rotate smoothly.|||/|
 |12.|The bot should move in forward, backward, left and right.|||/|
-|12.|It should have .|/||
+|13.|It should be able to store the collected particles.|||/|
