@@ -2,7 +2,7 @@
 |GOALS|BATTERY|EASY TO CARRY|REMOTE CONTROL|TOTAL SCORE|
 |-----|----|-----------|-------------|-------------|
 |BATTERY|***|0|1|1|
-|EAXY TO CARRY|0|***|0|0|
+|EASY TO CARRY|0|***|0|0|
 |REMOTE CONTROL|1|1|***|2|
 ***
 ## 1.9. Prioritized Objective List
