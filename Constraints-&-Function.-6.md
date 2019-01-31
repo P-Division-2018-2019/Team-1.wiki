@@ -15,6 +15,6 @@
 |-----|--------------------------------------------------------------------------|
 |1.|The bot should be able to collect the sand,mud and gravels particle.|
 |2.|The bot should be able to rotate.|
-|3.|The bot should be able to move in forward,backward, left and right smoothly.|
+|3.|The bot should be able to move in forward, backward, left and right directions.|
 |4.|The bot should be able to store the collected particles.|
 
