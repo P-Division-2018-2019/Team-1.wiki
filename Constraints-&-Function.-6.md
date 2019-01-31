@@ -8,7 +8,7 @@
 |4.|The digging depth should be 5cm.|
 |5.|The bot should cover 5cm while digging.|
 |6.|The size of the blade should be 10cm.|
-|7.|The speed of bot should be 10km/sec.|
+|7.|The speed of bot should be 5km/hour.|
 ***
 
 1.11. List of Functions
@@ -16,7 +16,7 @@
 |Sl.No|Functions                                       |
 |-----|--------------------------------------------------------------------------|
 |1.|The bot should be able to collect the sand,mud and gravels particle.|
-|2.|The bot should be able to help for the scientific study on collected samples.|
-|3.|The bot should be able to move and rotate smoothly.|
+|2.|The bot should be able to rotate.|
+|3.|The bot should be able to move in forward,backward, left and right smoothly.|
 |4.|The bot should give notification after the completion of task like buzzer or light.|
 
