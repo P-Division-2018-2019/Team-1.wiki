@@ -1,13 +1,13 @@
 ##  1.8. Pair-Wise Comparison Chart(PCC)
-|GOALS|COST|PERFORMANCE| USER-FRIENDLY |TOTAL SCORE|
+|GOALS|BATTERY|EAXY TO CARRY|REMOTE CONTROL|TOTAL SCORE|
 |-----|----|-----------|-------------|-------------|
-|COST|***|0|1|1|
-|PERFORMANCE|1|***|1|2|
-|USER-FRIENDLY|0|0|***|0|
+|BATTERY|***|0|1|1|
+|EAXY TO CARRY|0|***|0|0|
+|REMOTE CONTROL|1|1|***|2|
 ***
 ## 1.9. Prioritized Objective List
 |Sl.No|Objective|
 |-----|---------|
-|1.|Performance|
-|2.|Cost|
-|3.|User-Friendly|
+|1.|REMOTE CONTROL|
+|2.|BATTERY|
+|3.|EAXY TO CARRY|
