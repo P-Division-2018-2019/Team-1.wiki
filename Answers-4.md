@@ -14,4 +14,4 @@
 |10.|The bot should be able rotate smoothly.|||/|
 |11.|The bot should move in forward, backward, left and right.|||/|
 |12.|It should be able to store the collected particles.|||/|
-|13.|The bot should be easy to carry|
+|13.|The bot should be easy to carry|/|||
