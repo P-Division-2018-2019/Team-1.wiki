@@ -10,4 +10,4 @@
 |-----|---------|
 |1.|REMOTE CONTROL|
 |2.|BATTERY|
-|3.|EAXY TO CARRY|
+|3.|EASY TO CARRY|
