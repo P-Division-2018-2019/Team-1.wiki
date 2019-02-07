@@ -16,5 +16,5 @@
 |1.|The bot should be able to collect the sand, mud and gravels particle.|
 |2.|The bot should be able to rotate.|
 |3.|The bot should be able to move in forward, backward, left and right directions.|
-|4.|The bot should be able to store the collected particles.|
+|4.|The bot should be able to dig the surface.|
 |5.|The bot should be able to segregate(sieve) the particles.|
