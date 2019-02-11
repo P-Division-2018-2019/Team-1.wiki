@@ -1,10 +1,9 @@
-|SI.NO|Functions|
+|Sl.No|Functions|
 |-----|---------|
-|1.|Motion of the bot in both rotational and translational.|
-|2.|Digging of land.|
-|3.|Segregation of particles.|
-|4.|Collection of particles.|
-|5.|Transfer of materials (weight<=1kg) from one place to other place.|
-|6.|Loading of trucks.|
+|1.|Bot movement -> Right,Left,Forward,Backward|
+|2.|Digging the surface.|
+|3.|Collecting soil particles in the bucket.|
+|4.|Segregation of particles.|
+|5.|Unload the collected soil particles.|
 
 
