@@ -1,3 +1,5 @@
+## *Lists of functions of excavation bot:
+
 |Sl.No|Functions|
 |-----|---------|
 |1.|Bot movement -> Right,Left,Forward,Backward|
