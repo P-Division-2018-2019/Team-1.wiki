@@ -1,4 +1,4 @@
-## *Lists of functions of excavation bot:
+## *List of functions of excavation bot:
 
 |Sl.No|Functions|
 |-----|---------|
