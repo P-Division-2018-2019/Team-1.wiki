@@ -1,4 +1,4 @@
-##  * Morphological Chart:
+##  2.4: MORPHOLOGICAL CHART:
 
 |Sl.No|Sub-Function|Mean1|Mean2|Mean3|Mean4|
 |-----|------------|-----|-----|-----|-----|
