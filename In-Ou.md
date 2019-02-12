@@ -8,4 +8,6 @@
 |1.|Material| Soil particles |Segregated soil particles|
 |2.|Data|On/Off signal |No data|
 |3.|Energy|Electrical energy |Mechanical energy|
+
+![INPUT OUTPUT IMAGE](https://user-images.githubusercontent.com/46949747/52653592-39fa4600-2f16-11e9-9110-fda7ee98840c.jpg)
         
