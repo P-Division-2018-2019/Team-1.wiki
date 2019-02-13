@@ -4,5 +4,5 @@
 |-----|------------|-----|-----|-----|-----|
 |1.|Movement|Chain|Wheel|Belt|Sprocket|
 |2.|Arm-movement|Servo motor(By Screw Mechanism)|Hydroulic|||
-|3.|Store|Bucket||||
-|4.|Seiving|Colander|Horizontal seiving machine|Tap seiving|Sand seive Set|
+|3.|Digger|Bucket|Convayer belt mechanism|Bucket arm with servo motor||
+|4.|Seiving|Sand seive Set|Horizontal seiving machine|Tap seiving|Colander|
