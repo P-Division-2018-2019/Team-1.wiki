@@ -9,5 +9,4 @@
 |2.|Data|On/Off signal |No data|
 |3.|Energy|Electrical energy |Mechanical energy|
 
-![INPUT OUTPUT IMAGE](https://user-images.githubusercontent.com/46949747/52653592-39fa4600-2f16-11e9-9110-fda7ee98840c.jpg)
-        
+![system](https://user-images.githubusercontent.com/46949747/52836823-3af7c700-3112-11e9-964b-832e75365322.jpg)
