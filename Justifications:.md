@@ -1,22 +1,25 @@
 |Design Idea No.|Objective|Score given|Justification|
 |--------------|---------|-----------|-------------|
 |1.|Safety|||
-||Affordable|||
+||Remote Control|||
 ||Portable|||
-||User friendly|||
-||cost|||
+||Rechargeable Battery|||
+||Storage|||
+|||||
 |2.| Safety|||
-||Affordable|||
+||Remote Control|||
 ||Portable|||
-||User friendly|||
-||Cost|||
+||Rechargeable Battery|||
+||Storage|||
+|||||
 |3.|Safety|||
-||Affordable|||
+||Remote Control|||
 ||Portable|||
-||User friendly|||
-||cost|||
+||Rechargeable Battery|||
+||Storage|||
+|||||
 |4.|Safety|||
-||Affordable|||
+||Remote Control|||
 ||Portable|||
-||User friendly|||
-||cost|||
+||Rechargeable Battery|||
+||Storage|||
