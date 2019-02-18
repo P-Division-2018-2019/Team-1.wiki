@@ -2,11 +2,11 @@
 
 |Objectives|Weightage|
 |----------|---------|
-|Safety||
-|Ease of Use||
-|Portability||
-|Use of Standard Parts||
-|Cost||
+|Safety|6|
+|Remote Control|9|
+|Portability|7|
+|Rechargable Battery|6|
+|Storage|8|
 *********
 ## 2. PUGH Chart:
 
