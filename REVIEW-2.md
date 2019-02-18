@@ -12,6 +12,8 @@ REVIEW 2:
 ******
 REVEIW 3:
 ******
+[Glass box representation](https://github.com/P-Division-2018-2019/Team-1/wiki/glass-box-representation(as-design))
+******
 [Weightage & PUGH chart](https://github.com/P-Division-2018-2019/Team-1/wiki/Review_3-CONCEPT-SELECTION-AND-PRODUCT-ARCHITECTURE)
 ******
 [Justification](https://github.com/P-Division-2018-2019/Team-1/wiki/Justifications:)
