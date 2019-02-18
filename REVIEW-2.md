@@ -15,3 +15,5 @@ REVEIW 3:
 [Weightage & PUGH chart](https://github.com/P-Division-2018-2019/Team-1/wiki/Review_3-CONCEPT-SELECTION-AND-PRODUCT-ARCHITECTURE)
 ******
 [Justification](https://github.com/P-Division-2018-2019/Team-1/wiki/Justifications:)
+******
+[Sub-System List:](https://github.com/P-Division-2018-2019/Team-1/wiki/Sub-System-List:)
