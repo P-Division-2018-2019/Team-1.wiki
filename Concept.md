@@ -6,3 +6,6 @@
 
 # Concept 3:
 ![Concept 3 Image](https://user-images.githubusercontent.com/46949747/52953497-a610fa00-33ad-11e9-80b9-13be64bd4e1f.jpg)
+
+# Concept 4:
+  ![img-20190219-wa0024](https://user-images.githubusercontent.com/46970435/53033881-15fbaf00-3498-11e9-87e0-baa53a8a913a.jpg)
