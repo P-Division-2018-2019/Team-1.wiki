@@ -1,4 +1,4 @@
-|Sl.No|Sub System Name|
+|SI.No|Sub System Name|
 |-----|---------------|
 |1.|Movement(Right, Left, Forward, Backward)|
 |2.|Remote control|
@@ -14,6 +14,7 @@
 |Data Interaction|No|No|No|
 |Material Interaction|No|Yes|No|
 |Spatial Interaction|No|Yes|Yes|
+Explanation:
 
 ### Sub System 2:
 
