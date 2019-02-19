@@ -34,7 +34,7 @@
 |Data Interaction|No|No|No|
 |Material Interaction|No|No|Yes|
 |Spatial Interaction|Yes|No|Yes|
-###Explanation :while digging the land,there is a material interaction between bucket and the land. and also there will be a spatial interaction between subsystem 3 to subsystem 1 and subsystem 4.there is no other interaction of subsystem 3 with other subsystems.  
+### Explanation :while digging the land,there is a material interaction between bucket and the land. and also there will be a spatial interaction between subsystem 3 to subsystem 1 and subsystem 4.there is no other interaction of subsystem 3 with other subsystems.  
 
 ### Sub System 4:
 
