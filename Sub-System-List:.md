@@ -14,7 +14,7 @@
 |Data Interaction|No|No|No|
 |Material Interaction|No|Yes|No|
 |Spatial Interaction|No|Yes|Yes|
-Explanation:
+### Explanation:The motion of the bot is mainly controlled by remote.there is an some energy(signals) will be transmitted. other than energy, there is no other interaction between subsystem 1 to subsystem 2.during movement of bucket there is material and spatial interaction between them and also there is an movement during unloading. 
 
 ### Sub System 2:
 
@@ -24,6 +24,7 @@ Explanation:
 |Data Interaction|Yes|Yes|Yes|
 |Material Interaction|No|No|No|
 |Spatial Interaction|No|No|No|
+### All the activities of the bot like movement,digging and unloading are controlled by remote.so there is an data interaction between subsystem 1 with all  the subsystems.
 
 ### Sub System 3:
 
@@ -33,6 +34,7 @@ Explanation:
 |Data Interaction|No|No|No|
 |Material Interaction|No|No|Yes|
 |Spatial Interaction|Yes|No|Yes|
+###while digging the land,there is a material interaction between bucket and the land. and also there will be a spatial interaction between subsystem 3 to subsystem 1 and subsystem 4.  
 
 ### Sub System 4:
 
@@ -42,4 +44,4 @@ Explanation:
 |Data Interaction|No|No|No|
 |Material Interaction|Yes|No|Yes|
 |Spatial Interaction|Yes|No|Yes|
-
+### There is an material and spatial interaction of subsystem 4 with subsystem 1 and subsystem 3.that is while unloading of materials ,there is a movement  of bucket and interaction of materials.there is no other interaction of unloading with other subsystems. 
