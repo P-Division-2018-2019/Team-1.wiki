@@ -22,4 +22,4 @@
 ||Remote Control|-9|Since it contains many mechanisms it is hard to control by remote|
 ||Portable|0|components used are larger and more in number|
 ||Rechargeable Battery|0|The battery capacity is same as datum|
-||Storage|-16|No storage capacity available|
+||Storage|-16|No storing capacity|
