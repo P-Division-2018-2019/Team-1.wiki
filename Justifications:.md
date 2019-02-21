@@ -18,8 +18,8 @@
 ||Rechargeable Battery|12|Big battery can be used as this design has much space, which can lead to good battery backup|
 ||Storage|16|Storage process is instantaneous. No extra mechanism is needed to store|
 |||||
-|4.|Safety|||
-||Remote Control|||
-||Portable|||
-||Rechargeable Battery|||
-||Storage|||
+|4.|Safety|6|It is much safer because it doesn't have sharp edges on the bucket|
+||Remote Control|-9|Since it contains many mechanisms it is hard to control by remote|
+||Portable|0|components used are larger and more in number|
+||Rechargeable Battery|0|The battery capacity is same as datum|
+||Storage|-16|No storage capacity available|
