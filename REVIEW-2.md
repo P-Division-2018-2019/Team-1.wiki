@@ -12,7 +12,9 @@ REVIEW 2:
 ******
 REVEIW 3:
 ******
-[Sub-System Hierarchy](https://github.com/P-Division-2018-2019/Team-1/wiki/Sub-System-Hierarchy)
+[Sub-System-Hierarchy](https://github.com/P-Division-2018-2019/Team-1/wiki/Sub-System-Hierarchy-1)
+******
+[Component Hierarchy](https://github.com/P-Division-2018-2019/Team-1/wiki/Sub-System-Hierarchy)
 ******
 [Glass box representation](https://github.com/P-Division-2018-2019/Team-1/wiki/glass-box-representation(as-design))
 ******
