@@ -7,4 +7,4 @@
 |5.|Blade|Thin metal sheet|length=5 mm,width=5 mm|1|Laser cutting|
 |6.|Roller|Aluminium metal sheet|15 mm|1|Laser cutting|
 |7.|Battery||9 v|1||
-|8.|Base|Foam sheet(high density)|10 mm|1|Laser cutting|
+|8.|Chessy|Foam sheet(high density)|10 mm|1|Laser cutting|      |9.|primary arm|acrylic sheet|5mm|1|Laser cutting|        |10.|Secondary arm|foam sheet|5mm|1|Laser cutting|
