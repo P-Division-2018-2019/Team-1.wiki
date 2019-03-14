@@ -9,7 +9,7 @@
 |7.|Battery||9 v|1||
 |8.|Chessy|Foam sheet(high density material)|length=400mm width=300mm|1|Manual cutting|
 |9.|primary arm|Acrylic sheet|l=400mm h=50mm t=40mm|2|Laser cutting|
-|10.|Secondary arm|Foam sheet|l=300mm w=40mm h=50mm|2|Laser cutting| 
+|10.|Secondary arm|Acrylic sheet|l=300mm w=40mm h=50mm|2|Laser cutting| 
 |11.|Support for 2 arms|Acrylic sheet|l=300mm h=60mm w=35mm|1|Laser cutting|
 |11.|Screw|Alloy||15|
 |12.|Cylindrical screw|Alloy|l=120mm r=10mm|1||
