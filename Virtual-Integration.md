@@ -7,3 +7,4 @@
 ## Circuit Diagram:
 ![](https://user-images.githubusercontent.com/46949747/57243324-7c35ae00-7053-11e9-82c0-163e24090ea7.PNG)
 ## BOM:
+![](https://user-images.githubusercontent.com/46949747/57243512-f108e800-7053-11e9-8032-16dcad7cbb4d.jpeg)
