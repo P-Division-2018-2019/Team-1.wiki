@@ -1,6 +1,6 @@
 # Sub Systems:
 
-sub system 1:Wheels
+## sub system 1:Wheels
 ## 3D Model:
 ![Wheels](https://user-images.githubusercontent.com/46949747/57233084-99f71900-703b-11e9-87b2-93a4c0e711cf.PNG)
 ## Flow Chart:
@@ -10,7 +10,7 @@ sub system 1:Wheels
 ## BOM:
 
 ***
-sub system 2:Arm Movement(Material Extraction)
+## sub system 2:Arm Movement(Material Extraction)
 ## 3D Model:
 ![Screw Mechanism](https://user-images.githubusercontent.com/46949747/57233083-995e8280-703b-11e9-9466-9bf8ac356339.PNG)
 ## Flow Chart:
@@ -20,7 +20,7 @@ sub system 2:Arm Movement(Material Extraction)
 ## BOM:
 
 ***
-sub system 3:Roller(Collection Unit)
+## sub system 3:Roller(Collection Unit)
 ## 3D Model:
 ![Roller](https://user-images.githubusercontent.com/46949747/57233082-995e8280-703b-11e9-90c6-8e6ef9bf13ce.PNG)
 ## Flow Chart:
