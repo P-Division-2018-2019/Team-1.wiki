@@ -23,6 +23,7 @@ sub system 3:Arm Movement
 ![Screw Mechanism](https://user-images.githubusercontent.com/46949747/57233083-995e8280-703b-11e9-9466-9bf8ac356339.PNG)
 ## Flow Chart:
 ## Circuit Diagrams:
+![Screw Mechanism](https://user-images.githubusercontent.com/46949747/57236424-a7fc6800-7042-11e9-8f11-6eb0299f4ae5.PNG)
 ## BOM:
 
 ***
