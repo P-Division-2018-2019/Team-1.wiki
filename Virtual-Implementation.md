@@ -32,5 +32,6 @@ sub system 4:Roller
 ## 3D Model:
 ![Roller](https://user-images.githubusercontent.com/46949747/57233082-995e8280-703b-11e9-90c6-8e6ef9bf13ce.PNG)
 ## Flow Chart:
+![Roller Flowchart](https://user-images.githubusercontent.com/46949747/57237940-dfb8df00-7045-11e9-8371-7b50c6b12d74.png)
 ## Circuit Diagrams:
 ## BOM:
