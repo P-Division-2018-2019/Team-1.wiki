@@ -12,7 +12,7 @@ sub system 2:Wheels
 ## 3D Model:
 ![Wheels](https://user-images.githubusercontent.com/46949747/57233084-99f71900-703b-11e9-87b2-93a4c0e711cf.PNG)
 ## Flow Chart:
-
+![Wheels Flow Chart](https://user-images.githubusercontent.com/46949747/57235971-b302c880-7041-11e9-8c8f-8e8adffb4276.jpeg)
 ## Circuit Diagrams:
 ![Wheels Circuit](https://user-images.githubusercontent.com/46949747/57235511-a16cf100-7040-11e9-9c9f-ee7b2ddd079e.PNG)
 ## BOM:
