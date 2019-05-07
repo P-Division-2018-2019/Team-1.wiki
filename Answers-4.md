@@ -15,4 +15,3 @@
 |11.|It should be able to collect particles.|||/|
 |12.|The bot should be easy to carry|/|||
 |13.|The bot should be able to store the particles.|/|||
-|14.|The bot should be able to segregate particles.|||/|
