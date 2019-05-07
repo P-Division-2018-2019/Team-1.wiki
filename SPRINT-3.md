@@ -17,5 +17,14 @@ that is we are controlled the screw mechanism through Bluetooth module.
 ### Testing Phase:
 
 We treated the working of DC motor,and it is attached to the chessy. We have checked the DC motor whether it working or not.Then we connected DC motor to relay and to the Arduino and made it run and worked successfully.
-Thus we completed with the sprint 3.   
+Thus we completed with the sprint 3. 
+
+
+
+
+## Built subsystem photo:
+
+![IMG-20190507-WA0020](https://user-images.githubusercontent.com/46956239/57315509-5b339280-7111-11e9-8637-c86bcce08bc7.jpg)
+
+  
    
