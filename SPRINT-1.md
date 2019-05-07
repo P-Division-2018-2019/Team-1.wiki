@@ -118,6 +118,8 @@ void loop() {
 
 }
 ## Built subsystem photo:
+![IMG-20190507-WA0021](https://user-images.githubusercontent.com/46956239/57316007-705cf100-7112-11e9-92b9-0a7edf6738ef.jpg)
+
   
   
 
