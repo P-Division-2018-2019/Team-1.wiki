@@ -13,7 +13,7 @@ We treated the working of servomotor attached to the roller we have checked serv
  Thus we completed with sprint 2.
 
 ## Program:
-![](https://user-images.githubusercontent.com/46949747/57320542-c5056980-711c-11e9-9420-62fcb2efffd6.png)
+![](https://user-images.githubusercontent.com/46949747/57320543-c59e0000-711c-11e9-8ef8-b465d04328bc.png)
 
 ## Built subsystem photo:
 ![IMG-20190507-WA0019](https://user-images.githubusercontent.com/46956239/57315007-515d5f80-7110-11e9-9b5b-ac9b1091e837.jpg) 
