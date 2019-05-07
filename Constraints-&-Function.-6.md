@@ -17,4 +17,3 @@
 |2.|The bot should be able to rotate.|
 |3.|The bot should be able to move in forward, backward, left and right directions.|
 |4.|The bot should be able to dig the surface.|
-|5.|The bot should be able to segregate(sieve) the particles.|
