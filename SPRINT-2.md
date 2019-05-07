@@ -12,6 +12,9 @@ There is an spatial interaction between locomotory system with loading and unloa
 We treated the working of servomotor attached to the roller we have checked servomotor whether it is working or not and then we connected the servomotor to the Arduino and made it run and it worked successfully.
  Thus we completed with sprint 2.
 
+## Program:
+![](https://user-images.githubusercontent.com/46949747/57320542-c5056980-711c-11e9-9420-62fcb2efffd6.png)
+
 ## Built subsystem photo:
 ![IMG-20190507-WA0019](https://user-images.githubusercontent.com/46956239/57315007-515d5f80-7110-11e9-9b5b-ac9b1091e837.jpg) 
 
