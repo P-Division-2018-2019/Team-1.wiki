@@ -20,3 +20,6 @@
 [BOM](https://github.com/P-Division-2018-2019/Team-1/wiki/Bill-Of-Materials-(B-O-M))
 ### [Virtual Implementation](https://github.com/P-Division-2018-2019/Team-1/wiki/Virtual-Implementation)
 ### [Virtual Integration](https://github.com/P-Division-2018-2019/Team-1/wiki/Virtual-Integration)
+### [SPRINT 1](https://github.com/P-Division-2018-2019/Team-1/wiki/SPRINT-1)
+### [SPRINT 2](https://github.com/P-Division-2018-2019/Team-1/wiki/SPRINT-2)
+### [SPRINT 3](https://github.com/P-Division-2018-2019/Team-1/wiki/SPRINT-3)
