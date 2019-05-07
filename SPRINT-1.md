@@ -9,7 +9,7 @@
 #### We tested the individual working of dc motor attached to chassy .we have first checked DC motor and arduino and made it run it.it worked successfully.
 Thus we completed with sprint 1.
 ### Program:
-
+![](https://user-images.githubusercontent.com/46949747/57320549-c6369680-711c-11e9-9d36-6d3dc24569c2.png)
 ## Built subsystem photo:
 ![IMG-20190507-WA0021](https://user-images.githubusercontent.com/46956239/57316007-705cf100-7112-11e9-92b9-0a7edf6738ef.jpg)
 
